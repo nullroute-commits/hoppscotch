@@ -38,13 +38,13 @@
     "@types/lodash": "4.17.20",
     "@types/uuid": "10.0.0",
     "typescript": "5.9.2",
-    "vite": "6.3.5"
+    "vite": "6.4.2"
   },
   "dependencies": {
     "fp-ts": "2.16.11",
     "io-ts": "2.2.22",
     "jose": "6.0.13",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "parser-ts": "0.7.0",
     "uuid": "11.1.0",
     "verzod": "0.4.0",
