@@ -16,7 +16,7 @@ thiserror = { version = "2.0.3", features = [] }
 url = { version = "2.5.3", features = ["serde"] }
 reqwest = { version = "0.12.9", features = ["json"] }
 zip = { version = "2.2.0", features = [] }
-tokio = { version = "1.41.1", features = [] }
+tokio = { version = "1.50.0", features = [] }
 mime-infer = { version = "3.0.0", features = [] }
 regex = { version = "1.11.1", features = [] }
 tracing = "0.1.41"
@@ -27,7 +27,7 @@ base64 = "0.22.1"
 blake3 = { version = "1.5.4", features = ["serde"] }
 ed25519-dalek = { version = "2.1.1", features = ["rand_core", "serde"] }
 hex = "0.4.3"
-lru = "0.12.5"
+lru = "0.16.3"
 sysinfo = "0.34.2"
 humantime-serde = "1.1.1"
 futures = "0.3.31"
@@ -43,7 +43,7 @@ tauri-plugin = { version = "2.0.1", features = ["build"] }
 [target.'cfg(target_os = "macos")'.dependencies]
 cocoa = "0.26.0"
 objc = "0.2.7"
-rand = "0.8.5"
+rand = "0.8.6"
 
 [target.'cfg(target_os = "windows")'.dependencies]
 windows = { version = "0.58.0", features = [
